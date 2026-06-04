@@ -2,7 +2,7 @@
 
 Example of an [Ember](https://emberjs.com/) application that can be deployed to **Hostman** without configuration.
 
-:tada: [Demo]()
+:tada: [Demo](https://hostman-cloud-app-example-ember-fb6a.hostman.dev/)
 
 :rocket: [Create your Apps](https://hostman.com/my/apps/create)
 
